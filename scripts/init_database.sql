@@ -24,6 +24,8 @@ BEGIN
 END;
 GO
 
+-- 'GO' in the SQL is like separate batches when working with multiple SQL statements.
+
 -- Create the 'DataWarehouse' database
 CREATE DATABASE DataWarehouse;
 GO
@@ -32,6 +34,7 @@ USE DataWarehouse;
 GO
 
 -- Create Schemas
+-- we can check the schema if it creatd,  Security > Schemas
 CREATE SCHEMA bronze;
 GO
 
